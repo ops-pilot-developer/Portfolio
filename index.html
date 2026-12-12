@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Danish | Web Engineer & WordPress Developer</title>
+<meta name="description" content="Portfolio of Muhammad Danish: WordPress, React, TypeScript and Node.js developer from Karachi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div class="progress" id="progress"></div>
+
+<header class="nav">
+  <a href="#home" class="logo">danish<span>.dev</span></a>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+    <a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" aria-label="Switch theme">◐</button>
+  <button id="burger" aria-label="Menu">☰</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="hello">Hi, I'm</p>
+    <h1>Muhammad Danish</h1>
+    <h2><span id="typed"></span><i class="caret"></i></h2>
+    <p class="lead">Four years of experience and 40+ websites delivered. I build fast, search-optimized websites with clean, maintainable code, from WordPress to React and Node.js.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View live demos</a>
+      <a class="btn" href="#contact">Hire me</a>
+      <a class="btn ghost" href="Muhammad_Danish.pdf" download>Download CV</a>
+    </div>
+  </div>
+  <div class="window" id="tilt">
+    <div class="bar"><b></b><b></b><b></b><em>danish.ts</em></div>
+<pre><code><span class="k">const</span> <span class="v">danish</span> = {
+  role: <span class="s">"Web Engineer"</span>,
+  stack: [<span class="s">"WordPress"</span>, <span class="s">"React"</span>,
+          <span class="s">"TypeScript"</span>, <span class="s">"Node.js"</span>],
+  sites: <span class="n">40</span>,
+  seo: <span class="k">true</span>,
+  city: <span class="s">"Karachi"</span>,
+  <span class="f">hireMe</span>() { <span class="k">return</span> <span class="s">"anytime"</span>; }
+};</code></pre>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <h3 class="title">About me</h3>
+  <div class="grid2">
+    <p class="reveal">I am a Web Engineer based in Karachi, Pakistan. I help businesses grow online by building custom WordPress themes and plugins, WooCommerce stores, and React and Node.js features. Performance, Core Web Vitals, and SEO are part of every project I deliver. I am currently completing a Diploma in Software Engineering at Aptech, which gives me a solid programming foundation in C, C++, C#, Java, and SQL.</p>
+    <div class="stats reveal">
+      <div><strong data-n="4">0</strong><span>Years experience</span></div>
+      <div><strong data-n="40" data-plus>0</strong><span>Websites delivered</span></div>
+      <div><strong data-n="2">0</strong><span>Companies</span></div>
+      <div><strong data-n="100" data-pct>0</strong><span>On-time delivery</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="sec">
+  <h3 class="title">Skills</h3>
+  <div class="skills">
+    <div class="card reveal"><h4>WordPress</h4><p>Custom themes, child themes, plugins, Gutenberg blocks, Elementor, WooCommerce, ACF, CPT, REST API, multisite, security.</p><div class="bar2"><i data-w="95"></i></div></div>
+    <div class="card reveal"><h4>SEO</h4><p>On-page and technical SEO, Yoast, Rank Math, schema markup, Core Web Vitals.</p><div class="bar2"><i data-w="90"></i></div></div>
+    <div class="card reveal"><h4>Frontend</h4><p>TypeScript (advanced), JavaScript ES6+, React, HTML5, CSS3, Bootstrap.</p><div class="bar2"><i data-w="90"></i></div></div>
+    <div class="card reveal"><h4>Backend</h4><p>Node.js (advanced), Express.js, REST APIs, PHP, MySQL, SQL Server.</p><div class="bar2"><i data-w="85"></i></div></div>
+  </div>
+  <div class="chips reveal">
+    <span>TypeScript</span><span>React</span><span>Node.js</span><span>Express</span><span>WordPress</span><span>WooCommerce</span><span>PHP</span><span>MySQL</span><span>Git</span><span>C++</span><span>C#</span><span>Java</span>
+  </div>
+</section>
+
+<section id="experience" class="sec">
+  <h3 class="title">Experience</h3>
+  <div class="timeline">
+    <article class="reveal"><time>Aug 2025 – Aug 2026</time><h4>CMS Developer, DigiDesire</h4>
+      <p>Built and maintained WordPress sites, from custom themes and plugins to WooCommerce stores. Developed React and TypeScript features and Node.js APIs. Implemented schema markup and improved site speed and Core Web Vitals. Handled security, backups, and site migrations.</p></article>
+    <article class="reveal"><time>Apr 2023 – Jul 2025</time><h4>Web Engineer, DigiWorld</h4>
+      <p>Designed and maintained responsive websites for clients across industries. Customized themes, built plugin functionality, developed interactive front-end features with HTML, CSS, JavaScript, and React, and optimized for SEO and cross-browser compatibility.</p></article>
+    <article class="reveal"><time>In progress</time><h4>Diploma in Software Engineering, Aptech</h4>
+      <p>DHA Campus, Karachi, currently in the 5th semester. Also completed: WordPress Development (DP World, Gulshan E Hadeed Campus) and Intermediate in Pre-Engineering.</p></article>
+  </div>
+</section>
+
+<section id="projects" class="sec">
+  <h3 class="title">Projects</h3>
+  <p class="sub reveal">The demos below are fully working. Click a card to try it.</p>
+  <div class="projects">
+    <button class="card proj reveal" data-demo="tasks"><span class="tag">JavaScript app</span><h4>Task Manager</h4><p>Add, complete, filter, and delete tasks. Data is saved in your browser.</p><em>Open demo</em></button>
+    <button class="card proj reveal" data-demo="calc"><span class="tag">JavaScript</span><h4>Smart Calculator</h4><p>A calculator with full keyboard support.</p><em>Open demo</em></button>
+    <button class="card proj reveal" data-demo="pass"><span class="tag">Security tool</span><h4>Password Generator</h4><p>Custom length and character options, a strength meter, and one-click copy.</p><em>Open demo</em></button>
+    <a class="card proj reveal" href="https://drive.google.com/drive/folders/1JQqVecCHHQ9QSNAZ4_-xrXauoSfzPqyb?usp=sharing" target="_blank" rel="noopener"><span class="tag">WordPress</span><h4>40+ WordPress Sites</h4><p>Business, corporate, and e-commerce websites with SEO optimization.</p><em>View portfolio</em></a>
+    <a class="card proj reveal" href="https://github.com/ops-pilot-developer?tab=repositories" target="_blank" rel="noopener"><span class="tag">GitHub</span><h4>Programming Projects</h4><p>Academic and personal projects built with core programming languages and databases.</p><em>View repositories</em></a>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <h3 class="title">Let's work together</h3>
+  <div class="grid2">
+    <div class="reveal">
+      <p>Have a project, a job opportunity, or an idea to discuss? Send me a message and I will reply promptly.</p>
+      <ul class="links">
+        <li><a href="mailto:danishkhan26361@gmail.com">danishkhan26361@gmail.com</a></li>
+        <li><a href="https://wa.me/923263617807" target="_blank" rel="noopener">WhatsApp: 0326-3617807</a></li>
+        <li><a href="https://github.com/ops-pilot-developer" target="_blank" rel="noopener">GitHub</a></li>
+        <li>Karachi, Pakistan</li>
+      </ul>
+    </div>
+    <form id="form" class="reveal">
+      <input name="name" placeholder="Your name" required>
+      <input name="email" type="email" placeholder="Your email" required>
+      <textarea name="msg" rows="4" placeholder="Tell me about your project" required></textarea>
+      <button class="btn primary" type="submit">Send message</button>
+      <p id="formnote" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Muhammad Danish. Built with HTML, CSS and JavaScript.</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="panel">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <div id="demo"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
